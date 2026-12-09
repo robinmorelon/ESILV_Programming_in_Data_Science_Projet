@@ -55,3 +55,8 @@ pip install -r requirements.txt
 
 - `screenshots/` : captures de l'application Dash lancée en local, une par onglet, plus une avec le filtre modifié (2023, tués pour 100 accidents : `2_agregation_filtre_2023_tues_100_accidents.png`).
 - `Morelon_dashboard.pdf` : les mêmes captures réunies dans un PDF.
+
+## Slides de la présentation (`slides/`)
+
+- `Morelon_slides.pdf` : les slides de la présentation orale (5 minutes).
+- `Morelon_slides.pptx` : la version PowerPoint modifiable, avec le texte de l'oral dans les notes de chaque slide.
